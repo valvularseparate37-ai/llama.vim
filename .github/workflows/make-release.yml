@@ -83,3 +83,4 @@ jobs:
         run: |
           echo "Dry run complete - all checks passed."
           echo "Would have created tag: ${{ steps.checks.outputs.version }}"
+    concurrency: greenjava/ggml
